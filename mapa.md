@@ -43,7 +43,7 @@ markmap:
 - Factor por franja horaria -> Tabla tiempos_viaje en Supabase : depende de
 - Función con sesión y rol -> VROOM por openrouteservice : valida
 - Comida caliente: 40 min, 6 por contenedor -> Tandas de cocina como vueltas : alimenta
-- Cajas por vehículo: Jaime confirma -> rutas.js sola (1 vehículo) : valida
+- Cajas: moto 4, camioneta 18, combi 80 -> rutas.js sola (1 vehículo) : valida
 - Coordenadas en ficha del cliente -> Talleres opcionales con premio : alimenta
 - F une el PR #1 de rutas-reparto -> Probar ORS con clave real : bloquea
 
