@@ -34,7 +34,7 @@ markmap:
 - ⏳ rutas.js sola (1 vehículo)
 - ✅ Elegir vehículo por carga (28 dic)
 - ⏳ Talleres opcionales con premio
-- 🔄 Cajas por vehículo: Jaime confirma
+- ✅ Cajas: moto 4, camioneta 18, combi 80
 - ⏳ Agencia a provincias con hora
 
 ## Relaciones
