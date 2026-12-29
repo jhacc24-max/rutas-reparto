@@ -15,7 +15,7 @@
 ## Mapas y tiempos de viaje (matriz) con OpenStreetMap
 | Herramienta | Licencia | Último cambio | Uso gratis |
 |---|---|---|---|
-| openrouteservice (ORS) | GPL-3.0 (servidor) | 15 dic 2026 | API gratis con clave: matriz hasta 3 500 celdas (50x50), optimización 50 paradas/3 vehículos, ruta hasta 50 puntos. Cupo diario: su página de planes no cargó hoy; antes era ~500 matrices y ~500 optimizaciones al día. |
+| openrouteservice (ORS) | GPL-3.0 (servidor) | 15 dic 2026 | API gratis con clave, ahora en api.heigit.org (la dirección vieja api.openrouteservice.org se apagó en nov 2026): matriz hasta 3 500 celdas (50x50), optimización 50 paradas/3 vehículos, ruta hasta 50 puntos. Cupo diario: su página de planes no cargó hoy; antes era ~500 matrices y ~500 optimizaciones al día. |
 | OSRM | BSD-2 | 25 dic 2026 | Servidor público: 1 consulta por segundo, sin uso fuerte. No para producción. |
 | Valhalla | MIT | 27 dic 2026 | Solo propio (servidor). |
 | GraphHopper | Apache-2.0 | 17 dic 2026 | API con cupo gratis pequeño; propio pide servidor. |

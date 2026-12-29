@@ -1,4 +1,5 @@
 // Supabase Edge Function "optimizar-ruta": pide la ruta a VROOM (openrouteservice) sin exponer la clave.
+// Direccion: api.heigit.org (api.openrouteservice.org se apago en nov 2026; la misma clave sirve).
 // Despliegue: supabase secrets set ORS_API_KEY=...   y   supabase functions deploy optimizar-ruta
 // Seguridad: exige sesion de Supabase y rol permitido; solo manda coordenadas e ids (nada de nombres,
 // telefonos ni direcciones escritas); limita tamano; sin clave en el navegador.
@@ -48,7 +49,7 @@ Deno.serve(async (req) => {
   });
   } catch (e) { return new Response(String((e as Error).message), { status: 400, headers: cors }); }
 
-  const r = await fetch("https://api.openrouteservice.org/optimization", {
+  const r = await fetch("https://api.heigit.org/vroom/v0", {
     method: "POST", headers: { Authorization: Deno.env.get("ORS_API_KEY")!, "Content-Type": "application/json" },
     body: JSON.stringify({ jobs, vehicles, options: { g: false } }),
   });
