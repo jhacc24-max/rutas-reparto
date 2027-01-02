@@ -30,11 +30,11 @@ export const pedidoMenu = (id, nodo, menus = 1, ventana, v = RINCON) => ({
   id, nodo, carga: [menus], atencion: v.atencionSeg, maxViaje: v.maxViajeSeg, ...(ventana ? { ventana } : {}),
 });
 
-// Somos JJ: capacidad en cajas (caja de 12 litros de aceite, ~12 kg) y en kg. Jaime debe confirmar
-// cuantas cajas entran en cada uno. costo = peso relativo para elegir (gasolina, parqueo).
+// Somos JJ: capacidad en cajas (caja de 12 litros de aceite, ~12 kg) y en kg. Cajas dadas por F el
+// 28 dic 2026 (moto 4, camioneta 18 a 20, combi 80); kg = cajas x 12 con margen. costo = peso relativo para elegir (gasolina, parqueo).
 export const FLOTA_JJ = [
   { id: 'moto', nombre: 'Suzuki DAX', capacidad: [4, 50], tipos: [], costo: 1, velocidadKmh: 22 },   // 1-2 adelante, 2-3 amarradas atras
-  { id: 'camioneta', nombre: 'Camioneta VW tolva cerrada', capacidad: [40, 600], tipos: ['cerrado'], costo: 2, velocidadKmh: 20 },
+  { id: 'camioneta', nombre: 'Camioneta VW tolva cerrada', capacidad: [18, 220], tipos: ['cerrado'], costo: 2, velocidadKmh: 20 },
   { id: 'combi', nombre: 'Combi con puerta trasera', capacidad: [80, 900], tipos: ['cerrado'], costo: 2.5, velocidadKmh: 18 },
 ];
 export const JJ = { atencionSeg: 15 * MIN, premioTallerSeg: 10 * MIN }; // taller opcional: vale hasta 10 min de desvio
